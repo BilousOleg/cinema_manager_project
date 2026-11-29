@@ -31,6 +31,8 @@ module.exports.dbErrorHandler = (err, req, res, next) => {
       title: e.message,
     }));
 
+    console.log(errors);
+
     return res.status(422).send(errors);
   }
 

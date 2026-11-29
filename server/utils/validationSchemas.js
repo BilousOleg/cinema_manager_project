@@ -12,6 +12,9 @@ const positiveIntegerValidationSchema = (fieldName, defaultValue) =>
     .min(1, `${fieldName} must be greater than 0`)
     .default(defaultValue);
 
+module.exports.positiveIntegerValidationSchema =
+  positiveIntegerValidationSchema;
+
 const ID_VALIDATION_SCHEMA = yup.string().uuid();
 
 module.exports.ID_VALIDATION_SCHEMA = ID_VALIDATION_SCHEMA;
